@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadbh Egan portfolio</title>
+<meta name="claude:search" content="A soft editorial portfolio website for a digital content and marketing executive. Visitors browse case studies of social media campaigns, podcast clip marketing and sponsored content, click into each project page for a content gallery and metrics, then read about services and find contact details. Dusty blush and sage on textured paper, tall high-contrast serifs, flowing script lettering and taped paper collage frames, like a fashion moodboard or brand board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f4efe4,#2a2726);--blush:light-dark(#dac9c8,#6e5958);--rose:light-dark(#e9c9cf,#8a6268);--sage:light-dark(#d0d4c6,#4d5246);--ink:light-dark(#403e3e,#efe8dc);--wine:light-dark(#7d2e43,#e3a9b6);--card:light-dark(#fbf8f2,#34302f);--char:#403e3e;--cream:#f7f1e6;--mauve:light-dark(#c98d9b,#7b4c57);--plum:#5e2a35;--olive:light-dark(#6b6a2c,#c4c18a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper) repeating-linear-gradient(90deg,transparent 0 3px,rgba(120,100,80,.035) 3px 4px);color:var(--ink);font:18px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3,h4{font-family:"Bodoni Moda",Didot,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(38px,6vw,64px);letter-spacing:-.01em}
+.script{font-family:"Pinyon Script",cursive;font-weight:400}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.tape{position:absolute;width:96px;height:26px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.75);box-shadow:0 1px 3px rgba(0,0,0,.08);z-index:2}
+.pola{position:relative;margin:0;background:#fbf8f2;padding:10px 10px 0;box-shadow:0 10px 22px -12px rgba(64,62,62,.5);color:#403e3e}
+.pola .shot{position:relative;background:var(--phbg,var(--blush));overflow:hidden}
+.pola .shot::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 25%,rgba(255,255,255,.45),transparent 60%),repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.025) 2px 3px)}
+.mf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:2;background:#000}img.mf{background:none}
+.pola figcaption{font-family:"Pinyon Script",cursive;font-size:22px;line-height:1.2;padding:10px 4px 14px;min-height:52px}
+.sp{position:absolute;pointer-events:none;color:#fff;z-index:1;line-height:1;text-shadow:0 0 6px rgba(255,255,255,.9);animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.25;transform:scale(.7)}}
+.emb{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.emb path{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;filter:drop-shadow(1.5px 1.5px 0 rgba(255,255,255,.55)) drop-shadow(-1px -1px 0 rgba(70,30,40,.22))}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Pinyon Script";font-size:32px;text-decoration:none;color:var(--wine);line-height:1}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-style:italic;font-size:19px}
+@media(max-width:520px){nav .wrap{flex-wrap:nowrap}nav ul a{padding:0 8px;font-size:17px}.logo{font-size:28px}}
+nav ul a:hover{text-decoration:underline;text-underline-offset:4px}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Meadbh</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Say hello</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="home">
+<style>
+.hero{padding:clamp(16px,3vw,36px) 0 clamp(48px,7vw,90px);position:relative;overflow:hidden}
+.hi{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"a p m" "n n s" "y y .";column-gap:clamp(12px,3vw,40px);align-items:end;position:relative;color:var(--olive)}
+.hi .w{font-family:"Pinyon Script",cursive;font-size:clamp(76px,11vw,170px);line-height:.9}
+.hi .w1{grid-area:a;justify-self:end;align-self:start;margin-top:.2em}.hi .w2{grid-area:m;align-self:end;margin-bottom:.1em}.hi .w3{grid-area:n;justify-self:center;margin-top:-.25em;position:relative;z-index:2}
+.hi .portrait{grid-area:p;width:clamp(170px,22vw,280px);transform:rotate(-2deg);z-index:1}
+.hi .portrait .shot{aspect-ratio:4/5;--phbg:#e3c3ca}.hi .portrait img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:sepia(.12) contrast(1.02)}.hi .portrait .shot::before{z-index:1}
+.hi .sp{color:#d9a9b4;text-shadow:none;z-index:0}
+.hi .portrait{padding-bottom:40px}
+.hi .say{grid-area:y;justify-self:center;font:500 13px/1.6 "EB Garamond",serif;letter-spacing:.14em;text-transform:uppercase;margin:-.6em 0 0;position:relative;z-index:2}
+.hi .side{grid-area:s;justify-self:start;align-self:center;max-width:15em;font:500 13px/1.6 "EB Garamond",serif;letter-spacing:.14em;text-transform:uppercase;margin:0}
+@media(max-width:700px){.hi{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"a p" "m p" "n n" "y y" "s s"}.hi .say{justify-self:start}.hi .w1{justify-self:start;align-self:end;margin:0}.hi .w2{justify-self:start;align-self:start}.hi .w3{justify-self:start;margin-top:0}.hi .side{margin-top:8px}}
+.under{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:48px;align-items:start}
+.brands{color:var(--olive);align-self:center}
+.brands-row{margin-top:48px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--olive) 30%,transparent);text-align:center}.brands-row ul{justify-content:center}
+.brands p{margin:0 0 10px;font:500 13px/1.6 "EB Garamond",serif;letter-spacing:.14em;text-transform:uppercase}
+.brands ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.brands li{display:flex;align-items:center}
+.brands li:not(:last-child)::after{content:"✦";font-size:12px;margin:0 14px;color:#c98d9b}
+.brands a{font-family:"Bodoni Moda",serif;font-size:clamp(20px,2.2vw,26px);line-height:1.3;text-decoration:none;color:inherit}
+.brands a:hover{text-decoration:underline;text-underline-offset:4px}
+.notes{display:flex;gap:16px;flex-wrap:wrap}
+.note{position:relative;background:var(--card);padding:20px 22px 16px;box-shadow:0 8px 20px -12px rgba(64,62,62,.45);width:176px;text-decoration:none;color:inherit;display:block;transition:transform .2s}
+.note:hover{transform:translateY(-3px) rotate(0)!important}.note span:not(.tape){display:block}
+.note:nth-child(3){transform:rotate(-1deg);margin-top:6px}
+@media(max-width:600px){.notes{flex-wrap:nowrap;gap:10px}.note{width:auto;flex:1 1 0;padding:16px 10px 12px}.note b{font-size:18px!important}.note span:not(.tape){font-size:14px;line-height:1.35}.note .tape{width:60px;margin-left:-30px}}
+.note:nth-child(1){transform:rotate(-3deg)}.note:nth-child(2){transform:rotate(2deg);margin-top:16px}
+.note .tape{top:-12px;left:50%;margin-left:-48px;transform:rotate(-4deg)}
+.note b{font-family:"Bodoni Moda";font-weight:400;font-size:25px;line-height:1.15!important;margin-bottom:6px;display:block;line-height:1.1;color:var(--wine)}
+.note span{font-style:italic;font-size:16px}
+.intro{text-align:right;justify-self:end;max-width:30em}
+.intro p{font-size:clamp(19px,2vw,22px);margin:0 0 20px}
+.intro .title{font-family:"Bodoni Moda";font-size:clamp(22px,2.6vw,28px);line-height:1.2;margin-bottom:14px}
+.links{display:flex;gap:24px;justify-content:flex-end;flex-wrap:wrap}
+.links a{font-style:italic;font-size:20px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px}
+@media(max-width:820px){.under{grid-template-columns:minmax(0,1fr)}.intro{text-align:left;justify-self:start}.links{justify-content:flex-start}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap hi" data-sparkle="9">
+    <span class="w w1">Hi,</span>
+    <figure class="pola portrait"><div class="shot"><img src="images/portrait.jpg" alt="Portrait of Meadbh Egan" width="900" height="1125"></div></figure>
+    <span class="w w2">I’m</span>
+    <h1 class="w w3">Meadbh</h1>
+    <p class="say">(Say it “Maeve”)</p>
+    <p class="side">Digital content and marketing executive at RIP.ie, part of the Irish Times Group. Based in Dublin.</p>
+  </div>
+  <div class="wrap under">
+    <div class="notes" aria-label="What I do">
+      <a class="note" href="#parting-words"><span class="tape"></span><b>Short-form video</b><span>Parting Words Podcast</span></a>
+      <a class="note" href="#remembers-walk"><span class="tape"></span><b>Paid social</b><span>RIP.ie Remembers Walk</span></a>
+      <a class="note" href="#irish-times-debate"><span class="tape"></span><b>Sponsored content</b><span>The Irish Times Debate</span></a>
+    </div>
+    <div class="intro">
+      <p>I create platform-native social content that builds audiences and drives action, from short-form video and paid social to sponsored partner campaigns.</p>
+      <div class="links"><a href="#work">See my work</a><a href="#contact">Get in touch</a></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="brands brands-row">
+      <p>Brands I’ve worked with</p>
+      <ul>
+        <li><a href="#parting-words">RIP.ie</a></li>
+        <li><a href="#irish-times-debate">The Irish Times</a></li>
+        <li><a href="#irish-times-debate">DLA Piper</a></li>
+        <li><a href="#neurological-alliance">Neurological Alliance of Ireland</a></li>
+        <li><a href="#revel-at-the-ragg">Revel at the Ragg</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<style>
+.ribbon{border-block:1px solid color-mix(in srgb,var(--ink) 30%,transparent);overflow:hidden;white-space:nowrap;background:var(--mauve);color:#3d1f26}
+.ribbon div{display:inline-flex;gap:28px;padding:12px 0;font-family:"Bodoni Moda";font-style:italic;font-size:22px;animation:slide 50s linear infinite}
+.ribbon span::after{content:"✦";margin-left:28px;font-style:normal;color:#7d2e43}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="ribbon" aria-hidden="true"><div id="strip"></div></div>
+
+<style>
+#work{padding:clamp(64px,9vw,110px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:48px}
+.head h2 .script{font-size:1.15em;color:var(--wine)}
+.head p{max-width:34em;margin:0;font-style:italic;font-size:19px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);margin-bottom:56px;background:var(--card);box-shadow:0 18px 40px -26px rgba(64,62,62,.55);position:relative;text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s}
+.case:hover{transform:translateY(-4px) rotate(-.3deg);box-shadow:0 26px 50px -26px rgba(64,62,62,.6)}
+.case:nth-child(even){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.case:nth-child(even) .art{order:2}
+.case{margin-top:44px}.tab{position:absolute;top:-38px;left:0;height:40px;padding:4px 26px 0;border-radius:16px 26px 0 0;font-family:'Pinyon Script',cursive;font-size:26px;line-height:1.3;white-space:nowrap;max-width:80%;overflow:hidden;text-overflow:ellipsis}.case:nth-child(even) .tab{left:auto;right:0;border-radius:26px 16px 0 0}@media(max-width:820px){.case:nth-child(even) .tab{right:auto;left:0}}
+.case .art{position:relative;padding:clamp(24px,3.5vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden;min-height:320px}
+.case .art .client{font-family:"Pinyon Script";font-size:clamp(30px,3.5vw,40px);line-height:1}
+.case .art h3{font-size:clamp(32px,4vw,48px);line-height:1}
+.big{display:flex;gap:28px;flex-wrap:wrap}
+.big b{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(36px,5vw,56px);display:block;line-height:1}
+.big span{font-style:italic;font-size:16px}
+.case .body{padding:clamp(24px,3.5vw,40px)}
+.case .body p{margin:0 0 18px;font-size:20px;max-width:36em}
+.did{padding:0;margin:0;list-style:none}
+.did li{padding:9px 0 9px 26px;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);position:relative}
+.did li::before{content:"✦";position:absolute;left:0;color:var(--wine);font-size:14px;top:12px}
+.aside{display:block;font-style:italic;color:var(--wine);margin-top:14px}
+.more{display:inline-block;margin-top:22px;font-style:italic;font-size:20px;color:var(--wine);border-bottom:1px solid currentColor}
+@media(max-width:820px){.case,.case:nth-child(even){grid-template-columns:minmax(0,1fr)}.case:nth-child(even) .art{order:0}.case .art{min-height:240px}}
+.earlier{margin-top:88px}
+.earlier h3{font-size:clamp(30px,4vw,44px);margin-bottom:32px}
+.earlier h3 .script{color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.mini{display:block;text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s;position:relative;background:var(--card);padding:28px 26px 28px 46px;box-shadow:0 12px 28px -20px rgba(64,62,62,.55)}
+.mini::before{content:"";position:absolute;left:14px;top:18px;bottom:18px;width:12px;background:radial-gradient(circle,var(--paper) 5px,transparent 6px) 0 0/12px 34px repeat-y}
+.mini:nth-child(1){transform:rotate(-1deg)}.mini:nth-child(3){transform:rotate(1deg)}
+.mini .pola{margin:-6px 0 18px;transform:rotate(-1.5deg)}.mini .pola .shot{height:150px;position:relative}
+.mini .when{font-style:italic;font-size:16px;color:var(--wine)}
+.mini h4{font-size:26px;line-height:1.1;margin:6px 0 2px}
+.mini .role{font-family:"Pinyon Script";font-size:26px;margin:0 0 10px;line-height:1.2}
+.mini p{margin:0;font-size:17px}
+.mini .more{margin-top:16px;font-size:18px}
+.mini:hover{transform:translateY(-4px) rotate(0deg)!important;box-shadow:0 22px 40px -22px rgba(64,62,62,.6)}
+/* photo placeholder frame, shared */
+.ph{position:relative;background:var(--phbg,var(--blush));display:flex;align-items:flex-end;justify-content:flex-start;padding:12px;box-shadow:0 8px 18px -12px rgba(64,62,62,.5);overflow:hidden}
+.ph::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 25%,rgba(255,255,255,.45),transparent 60%),repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.025) 2px 3px)}
+.ph .mf{z-index:2}
+.ph span{position:relative;font-style:italic;font-size:15px;background:rgba(251,248,242,.85);color:#403e3e;padding:2px 10px;border-radius:99px}
+.ph .play{position:absolute;z-index:1;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(251,248,242,.8);display:grid;place-items:center}
+.ph .play::after{content:"";border-left:16px solid #403e3e;border-block:10px solid transparent;margin-left:4px}
+.ph .tape{top:-10px;right:16%;transform:rotate(5deg);width:70px;height:22px}
+</style>
+<section id="work">
+  <div class="wrap">
+    <div class="head">
+      <h2>Selected <span class="script">work</span></h2>
+      <p>Selected campaigns from my role at RIP.ie, part of the Irish Times Group, alongside earlier work in non-profit communications, hospitality and my own brand. Select a project for the full case study.</p>
+    </div>
+    <div id="cases"></div>
+    <div class="earlier">
+      <h3>Before <span class="script">RIP.ie</span></h3>
+      <div class="grid" id="minis"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--mauve);color:#3d1f26;position:relative;overflow:hidden;padding:clamp(64px,9vw,110px) 0}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px}
+#about h2{font-family:"Pinyon Script";font-size:clamp(72px,11vw,140px);line-height:.95;color:var(--plum);opacity:.92}
+#about .wrap{position:relative}#about .emb{color:var(--mauve)}
+#about p{font-size:20px;max-width:30em;margin:18px 0 0}
+.svc{background:var(--cream);padding:clamp(24px,3vw,36px);box-shadow:0 18px 40px -26px rgba(64,62,62,.55)}
+.svc h3{font-size:30px;margin-bottom:8px}
+.svc h3 .script{color:#7d2e43}
+.svc dl{margin:0}
+.svc div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid rgba(64,62,62,.18)}
+.svc dt{font-family:"Bodoni Moda";font-size:19px;line-height:1.3}
+.svc dd{margin:0;font-size:17px;font-style:italic}
+.tools{margin-top:28px;font-style:italic;font-size:18px}
+.tools ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:12px 0 0;font-style:normal}
+.tools li{background:#f3e3e6;border:1px solid rgba(94,42,53,.35);border-radius:99px;padding:4px 16px;font-size:16px}
+@media(max-width:820px){#about .wrap{grid-template-columns:minmax(0,1fr)}.svc div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="about">
+  <div class="embwrap" data-emb></div>
+  <div class="wrap">
+    <div>
+      <h2>About me</h2>
+      <p>I’m a digital content and marketing executive at RIP.ie, part of the Irish Times Group. I specialise in short-form video, social strategy and paid social, and I’ve delivered podcast, fundraising and sponsored partner campaigns across social, print and digital display.</p>
+      <p>I adapt tone of voice to the brand and the audience, from bright and playful to sensitive subjects like grief and remembrance, and I work closely with talent, partners and internal stakeholders to deliver content that performs.</p>
+      <div class="tools">Channels and platforms
+        <ul><li>TikTok</li><li>Instagram</li><li>Facebook</li><li>Meta paid social</li><li>Bunk1</li><li>Pinterest</li></ul>
+      </div>
+    </div>
+    <div class="svc">
+      <h3>What I <span class="script">do</span></h3>
+      <dl id="svc"></dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+#project{--pbg:#e6dce6;--pdeep:#4b2e48;--pacc:#a77a9f;--psoft:#f3edf3}
+.p-head{background:var(--pbg);color:var(--pdeep);padding:clamp(28px,5vw,56px) 0 clamp(48px,7vw,80px);position:relative;overflow:hidden}
+.p-head .wrap{position:relative}
+.back{display:inline-flex;align-items:center;min-height:44px;font-style:italic;font-size:19px;text-underline-offset:4px;margin-bottom:24px}
+.p-head .client{font-family:"Pinyon Script";font-size:clamp(40px,6vw,64px);line-height:1;color:var(--pacc)}
+.p-head h1{font-size:clamp(44px,8vw,96px);line-height:1;max-width:14ch;margin:4px 0 20px}
+.p-head .sum{font-size:clamp(19px,2.2vw,23px);max-width:34em;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:12px 40px;margin:32px 0 0;padding:20px 0 0;border-top:1px solid color-mix(in srgb,var(--pdeep) 30%,transparent)}
+.meta div{min-width:140px}
+.meta dt{font-style:italic;font-size:16px;opacity:.8}
+.meta dd{margin:0;font-family:"Bodoni Moda";font-size:19px}
+.p-star{position:absolute;right:-40px;top:-30px;width:clamp(180px,26vw,340px);fill:var(--psoft);opacity:.7}
+.p-head .emb{color:var(--pbg)}
+.p-cover{margin-top:clamp(-40px,-4vw,-24px);position:relative;z-index:1}
+.p-cover .ph{aspect-ratio:16/9;--phbg:var(--pacc)}
+.p-cover .ph span{font-size:16px}
+.p-sec{padding:clamp(56px,8vw,96px) 0 0}
+.p-sec h2{font-size:clamp(34px,5vw,54px);margin-bottom:28px;color:var(--pdeep)}
+.p-sec h2 .script{color:var(--pacc);font-size:1.15em}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px}
+.story p{font-size:20px;margin:0 0 16px}
+.story .did li::before{color:var(--pacc)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px}
+.metric{background:var(--psoft);padding:24px;border-top:4px solid var(--pacc);color:var(--pdeep)}
+.metric b{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(40px,5vw,58px);display:block;line-height:1.05}
+.metric span{font-style:italic;font-size:17px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;margin-top:36px}
+.chart{background:var(--psoft);padding:clamp(20px,3vw,32px);color:var(--pdeep)}
+.chart h3,.top h3,.sub{font-size:clamp(22px,2.6vw,28px);margin-bottom:18px;color:var(--pdeep)}
+.sub{margin:56px 0 20px;font-size:clamp(28px,4vw,40px)}.sub .script{color:var(--pacc);font-size:1.15em}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:16px}
+.bt{height:14px;background:color-mix(in srgb,var(--pacc) 15%,transparent);border-radius:99px;overflow:hidden}
+.bt i{display:block;height:100%;background:var(--pacc);border-radius:99px}
+.bar b{font-family:"Bodoni Moda";font-weight:400;font-size:17px;min-width:6.5em;text-align:right}
+@media(max-width:520px){.bar{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.bt{grid-column:1/-1;grid-row:2}}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
+.post{position:relative;background:#fbf8f2;padding:22px 22px 18px;box-shadow:0 10px 22px -12px rgba(64,62,62,.5);color:var(--pdeep)}
+.post:nth-child(2){transform:rotate(1deg)}.post:nth-child(1){transform:rotate(-1deg)}
+.post .pl{font-family:"Pinyon Script";font-size:30px;line-height:1.1;color:var(--pacc)}
+.post b{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(38px,5vw,52px);display:block;line-height:1.05;margin-top:6px}
+.post span{font-style:italic;font-size:16px}.post p{margin:10px 0 0;font-size:17px}
+.top{margin-top:56px;background:var(--pbg);padding:clamp(24px,4vw,44px);color:var(--pdeep)}
+.top .tl{font-family:"Pinyon Script";font-size:34px;color:var(--pacc);line-height:1}
+.top h3{font-size:clamp(26px,3.4vw,38px);max-width:24ch;margin:6px 0 24px}
+.tstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:18px;margin-bottom:28px}
+.tstats div{background:var(--psoft);padding:18px}
+.tstats b{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(34px,4vw,46px);display:block;line-height:1.05}
+.tstats span{font-style:italic;font-size:15px}
+.gnote{position:relative;max-width:680px;margin:0 0 36px;padding:clamp(22px,3vw,32px) clamp(22px,3vw,34px);background:var(--psoft);border-left:4px solid var(--pacc);box-shadow:0 12px 28px -20px rgba(64,62,62,.55);color:var(--pdeep)}
+.gnote h3{font-size:clamp(24px,3vw,30px);margin:0 0 8px}.gnote h3 .script{color:var(--pacc);font-size:1.2em}
+.gnote p{margin:0;font-size:19px;line-height:1.55}
+.lock{background:var(--psoft);border-top:4px solid var(--pacc);padding:clamp(22px,3vw,34px);margin-bottom:28px;color:var(--pdeep);max-width:640px}
+.lock h3{font-size:28px;margin-bottom:8px}.lock p{margin:0 0 16px}
+.lock label{display:block;font-style:italic;margin-bottom:6px}
+.lrow{display:flex;gap:10px;flex-wrap:wrap}
+.lrow input{flex:1 1 200px;min-height:48px;font:16px "EB Garamond",serif;padding:0 14px;border:1px solid color-mix(in srgb,var(--pdeep) 40%,transparent);background:#fff;color:#403e3e;border-radius:6px}
+.lock .btn{border-color:var(--pdeep);color:var(--pdeep)}.lock .btn:hover{background:var(--pdeep);color:#fff}
+#lockmsg{margin:12px 0 0;font-style:italic;min-height:1.6em}
+#lockg:empty{display:none}#lockg{margin-bottom:22px}
+.metric.blank{background:transparent;border:2px dashed color-mix(in srgb,var(--pacc) 70%,transparent)}
+.metric.blank b{opacity:.35}
+.mnote{font-style:italic;font-size:16px;margin:16px 0 0;opacity:.8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));grid-auto-flow:dense;gap:22px;align-items:start}
+.gallery .pola{--phbg:var(--pbg)}
+.gallery .pola:nth-child(3n+2){--phbg:var(--psoft);transform:rotate(1deg)}
+.gallery .pola:nth-child(4n+3){transform:rotate(-1.2deg)}
+.g-landscape{grid-column:span 2}.g-landscape .shot{aspect-ratio:3/2}.g-upright .shot{aspect-ratio:2/3}@media(max-width:520px){.g-landscape{grid-column:auto}}.g-reel .shot{aspect-ratio:9/16}.g-portrait .shot{aspect-ratio:4/5}.g-square .shot{aspect-ratio:1}.g-tall .shot{aspect-ratio:3/4}
+.g-wide{grid-column:span 2}.g-wide .shot{aspect-ratio:16/9}.g-leader{grid-column:1/-1;justify-self:start;width:min(100%,780px)}.g-leader .shot{aspect-ratio:728/90}.g-billboard{grid-column:1/-1}.g-billboard .shot{aspect-ratio:970/250}.g-mpu .shot{aspect-ratio:300/250}
+@media(max-width:520px){.g-wide{grid-column:auto}}
+.next{display:block;margin:clamp(64px,9vw,110px) 0 0;background:var(--pbg);color:var(--pdeep);text-decoration:none;padding:clamp(28px,5vw,56px) 0}
+.next .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.next small{font-style:italic;font-size:18px;display:block}
+.next strong{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(32px,5vw,56px);line-height:1.05}
+.next em{font-size:20px;border-bottom:1px solid currentColor}
+@media(max-width:820px){.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="project" hidden></main>
+
+<style>
+#contact{background:#e3b9c3;color:#3d1f26;padding:clamp(72px,10vw,130px) 0 40px;text-align:center;position:relative;overflow:hidden}
+#contact h2{font-family:"Pinyon Script";font-size:clamp(64px,12vw,150px);line-height:1;color:var(--plum)}
+#contact .emb{color:#e3b9c3}#contact .wrap{position:relative}
+#contact p{font-size:21px;max-width:30em;margin:20px auto 32px;font-style:italic}
+.mail{font-family:"Bodoni Moda";font-size:clamp(24px,4.4vw,44px);overflow-wrap:anywhere;text-decoration:none;display:inline-block;margin-bottom:24px;border-bottom:1px solid rgba(64,62,62,.5)}
+.btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:99px;font:italic 19px "EB Garamond",serif;text-decoration:none;border:1px solid #403e3e;background:transparent;color:#403e3e;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#403e3e;color:#f7f1e6}
+.btn.fill{background:#f7f1e6;border-color:#f7f1e6}
+.sample{font-size:15px;opacity:.75;margin:20px 0 0}
+#copied{font-style:italic}
+footer{margin-top:90px;padding-top:24px;border-top:1px solid rgba(64,62,62,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:16px}
+footer .script{font-size:28px;line-height:1}
+</style>
+<section id="contact" data-sparkle="7">
+  <div class="embwrap" data-emb></div>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>Open to digital content, social media and marketing roles, as well as freelance projects, in Dublin and beyond.</p>
+    <a class="mail" id="mail" href="mailto:meadbheganme@gmail.com">meadbheganme@gmail.com</a>
+    <div class="btns">
+      <button class="btn fill" id="copy" type="button">Copy email</button>
+      <a class="btn" href="https://www.linkedin.com/in/meadbh-e-741a77223">LinkedIn</a>
+      <span id="copied" role="status" aria-live="polite"></span>
+    </div>
+    <footer>
+      <span class="script">Meadbh Egan</span>
+      <span>© <span id="yr"></span> · <a href="#top">Back to top</a></span>
+    </footer>
+  </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const media=(src,label,poster,auto)=>!src?'':/\.(mp4|webm|mov)$/i.test(src)?(auto?`<video class="mf" src="${esc(src)}" autoplay muted loop playsinline aria-label="${esc(label)}"></video>`:`<video class="mf" src="${esc(src)}#t=0.5"${poster?` poster="${esc(poster)}"`:''} controls playsinline preload="metadata" aria-label="${esc(label)}"></video>`):`<img class="mf" src="${esc(src)}" alt="${esc(label)}" loading="lazy">`;
+const $=id=>document.getElementById(id);
+const STAR='<path d="M50 0 54 40 78 8 58 44 100 38 60 52 92 82 54 60 50 100 46 60 10 86 42 52 0 46 42 44 20 6 46 40Z"/>';
+
+const strip=['Short-form video','Social strategy','Paid social','Audience growth','Sponsored content','Community management','Photography'];
+$('strip').innerHTML=[...strip,...strip].map(s=>`<span>${esc(s)}</span>`).join('');
+
+/* ============================================================
+   EDIT YOUR PROJECTS HERE
+   - Text: change anything between the quote marks '...'
+     (if your text has an apostrophe, use a curly one ’ instead of ')
+   - metrics: ['figure','label']. Use null for a dashed "to add" box,
+     e.g. ['12,400','Total views across clips'] or [null,'Episode listens']
+   - gallery: ['shape','caption', video?, 'images/your-file.jpg']
+       shapes: reel (9:16), portrait (4:5), landscape (3:2 photo), upright (2:3 photo), square, tall (3:4), wide (16:9), leader (banner)
+       optional 5th item for videos: a still image shown before play
+       video?: 1 for a video with sound and controls, 2 for a silent looping animation, 0 for a photo
+       4th item: your photo or video file in the images folder,
+       e.g. ['reel','Episode clip, TikTok',1,'images/pw-clip1.mp4']
+   - cover: add cover:'images/your-file.jpg', after the title line
+   - pal: colours for the project page (bg, deep text, accent, soft panel)
+   ============================================================ */
+const cases=[
+ {id:'parting-words',client:'RIP.ie',title:'Parting Words Podcast',
+  pal:{bg:'#f2e2d2',deep:'#6b3236',acc:'#c56f2a',soft:'#faf1e6'},
+  cover:'images/pw-cover.jpg',
+  stats:[['8.7M','social reach, Season One'],['0 → 5k','TikTok followers']],
+  intro:'I led the short-form content and social promotion for Season One of Parting Words, RIP.ie’s podcast hosted by Muireann O’Connell, turning long-form episodes into platform-native clips that grew a dedicated audience across TikTok, Instagram and Facebook.',
+  meta:[['Role','Short-form content and social promotion'],['Channels','TikTok, Instagram, Facebook'],['Partner','An Post Insurance'],['Timeline','Season One, Season Two in production']],
+  did:['Owned the clip pipeline end to end: identified the highest-impact moments in each episode, then edited them into short-form clips and reels','Wrote platform-specific captions and managed the content calendar across TikTok, Instagram and Facebook','Launched a dedicated TikTok channel for the podcast and grew it from 0 to 5,000 followers through short-form content','Contributed to growing the podcast’s Instagram audience to 7,000 followers','Coordinated with the host and guests on cross-promotion to drive listenership for each episode','Supported production on Season One and continue to do so on Season Two'],
+  note:'Season Two is currently in production, with the launch campaign to follow.',
+  results:{
+   headline:[['8.7M','total social reach across Season One'],['211K','views, plays and downloads for the top episode'],['0 → 5,000','TikTok followers, from launch'],['7,000','Instagram followers']],
+   charts:[
+    {title:'Reach by platform',rows:[['Facebook',5982992],['Instagram',2127919],['TikTok',582649],['YouTube Shorts',17100]]},
+    {title:'Social reach by episode',note:'Every episode passed one million.',rows:[['Colm Hayes',1165034],['Jacqui Hurley',1458694],['Miriam O’Callaghan',1485568],['Daragh Fleming',1039413],['Eileen Loughlin',1987564],['Sarah Corbett Lynch',1574387]]}
+   ],
+   posts:[['Facebook','Sarah Corbett Lynch','Static quote post','562,276'],['Instagram','Eileen Loughlin','Audiogram clip','275,256'],['TikTok','Jacqui Hurley','Audiogram clip','163,000']],
+   top:{label:'Top episode',title:'Episode Two: Jacqui Hurley on Sudden Loss and Sibling Grief',
+    stats:[['211,045','combined views, plays and downloads'],['#4','Society and Culture, Apple Podcasts Ireland'],['#8','Trending Podcasts, Spotify Ireland'],['1.46M','social reach in the first month']],
+    split:[['YouTube',173805],['Spotify',18165],['Apple Podcasts',7074]]}
+  },
+  gallery:[
+   ['reel','Guest clip: Colm',1,'images/pw-colm-clip.mp4','images/pw-colm-clip-poster.jpg'],
+   ['portrait','Episode Six quote card',0,'images/pw-quote-episode-six.jpg'],
+   ['reel','Guest clip: Miriam',1,'images/pw-miriam-clip.mp4','images/pw-miriam-clip-poster.jpg'],
+   ['portrait','Season teaser post',0,'images/pw-teaser-post.jpg'],
+   ['portrait','“Some stories stay with us”',0,'images/pw-launch-post.jpg']
+  ]},
+ {id:'remembers-walk',client:'RIP.ie',title:'RIP.ie Remembers Walk',
+  pal:{bg:'#e2e5d8',deep:'#2f3b2c',acc:'#6f5f9c',soft:'#f3f2ea'},
+  cover:'images/walk-cover.jpg',
+  stats:[['€81,897','raised for charities'],['5,338 km','walked in March']],
+  intro:'A month-long fundraising campaign marking RIP.ie’s 20th anniversary, inviting participants to walk every day throughout March to raise money for a charity of their choice. I led the paid social strategy and delivery.',
+  meta:[['Role','Paid social lead'],['Channels','Meta paid social'],['Timeline','March, RIP.ie’s 20th anniversary']],
+  did:['Managed all paid social advertising for the campaign, from creative and copy through to scheduling','Created registration-driving assets, including an animated map of walks taking place across Ireland','Curated user-generated content into participant highlight videos to build momentum and community','Shared impact updates on kilometres walked, funds raised and woodland planted to keep participants motivated','Sustained promotion across the full month to drive sign-ups, participation and fundraising','Positioned the campaign around community, remembrance and RIP.ie’s 20-year milestone'],
+  results:{
+   headline:[['€81,897','raised for charities'],['5,338 km','walked across March'],['403 sq ft','of woodland planted'],['20 km','walk marking 20 years of RIP.ie']],
+   source:'Campaign totals for March.'
+  },
+    gallery:[
+   ['portrait','Participant highlights, user-generated video',1,'images/walk-ugc.mp4','images/walk-ugc-poster.jpg'],
+   ['portrait','Animated map ad',2,'images/walk-map.mp4'],
+   ['reel','Walk day reel',1,'images/walk-reel.mp4','images/walk-reel-poster.jpg'],
+   ['portrait','Registration post',0,'images/walk-register.jpg'],
+   ['portrait','“Every step counts” post',0,'images/walk-every-step.jpg'],
+   ['portrait','Walk day photo collage',0,'images/walk-collage.jpg'],
+   ['portrait','Impact update',0,'images/walk-stats.jpg']
+  ]},
+ {id:'irish-times-debate',client:'The Irish Times',title:'The Irish Times Debate',
+  pal:{bg:'#e9e6e1',deep:'#232326',acc:'#d22630',soft:'#f6f4f0'},
+  cover:'images/itd-billboard.mp4',coverRatio:'970/250',
+  stats:[['96','speakers, 14 institutions'],['3','display ad formats']],
+  intro:'Following DLA Piper’s sponsorship of The Irish Times Debate, I was brought in across the Irish Times Group to help create and deliver sponsored assets for social, print and digital display.',
+  meta:[['Role','Sponsored content creation and delivery'],['Formats','Social, print, digital display'],['Partner','DLA Piper']],
+  did:['Created the social launch video and a series of sponsored social assets, from alumni quote cards to participation stats and round-by-round updates','Scheduled sponsored social content in line with sponsor requirements','Produced animated display ads for irishtimes.com, including billboard and leaderboard units, alongside static MPUs','Supported the production of print advertising','Worked cross-functionally with teams across the Irish Times Group'],
+  glance:[['14','debating institutions'],['96','speakers from across the country'],['3','display ad formats: billboard, leaderboard and MPU']],
+  results:{
+   headline:[['13','Facebook posts across the competition'],['3,047','post views'],['234','clicks'],['7.7%','of views led to a click']],
+   source:'Facebook page insights, October to December 2026.',
+   charts:[
+    {title:'Top posts by views',rows:[['Semi-final draw',519],['Round One draw',417],['Launch reel',355],['Quarter-final draw',304],['Quarter-final results',215]]},
+    {title:'Top posts by clicks',note:'Draw announcements drove the most clicks: about 1 in 6 views of the semi-final draw led to a click.',rows:[['Semi-final draw',86],['Round One draw',54],['Quarter-final draw',24],['Quarter-final photos',20],['Quarter-finals underway',13]]}
+   ]
+  },
+  gallery:[
+   ['reel','Social launch video',1,'images/itd-launch.mp4','images/itd-launch-poster.jpg'],
+   ['portrait','Alumni quote card',0,'images/itd-alumni-quote.jpg'],
+   ['portrait','Participation stats post',0,'images/itd-participation.jpg'],
+   ['portrait','Good luck post',0,'images/itd-good-luck.jpg'],
+   ['portrait','Round One update',0,'images/itd-round-one.jpg'],
+   ['mpu','MPU ad, irishtimes.com',0,'images/itd-mpu.jpg'],
+   ['leader','Animated leaderboard ad, irishtimes.com',1,'images/itd-leaderboard.mp4'],
+   ['tall','Print ad']
+  ]},
+ {id:'neurological-alliance',client:'Neurological Alliance of Ireland',title:'Comms for a national non-profit',
+  pal:{bg:'#e8e1f1',deep:'#3a2160',acc:'#7240a8',soft:'#f5f1fa'},
+  cover:'images/nai-cover.jpg',
+  stats:[['5','awareness moments'],['2025','Brain Awareness Week']],
+  intro:'As Communications Intern at the Neurological Alliance of Ireland, I supported communications for a national non-profit advocating for people living with neurological conditions.',
+  meta:[['Role','Communications Intern'],['Focus','Social campaigns and visual content'],['Campaign','#LoveYourBrain'],['Highlight','National Brain Awareness Week 2025']],
+  did:['Managed social media campaigns and expanded NAI’s online reach','Designed engaging visual content and social assets, from condition explainers to brain health tips','Supported the planning and delivery of National Brain Awareness Week 2025 under the #LoveYourBrain campaign, contributing to national advocacy and awareness','Extended awareness content across key dates through the year, including St Patrick’s Day, World Parkinson’s Day, MND Awareness Day and National Carers Week','Made complex health information clear and approachable for a general audience'],
+  glance:[['5','awareness moments, from Brain Awareness Week to National Carers Week'],['50,000','people diagnosed with a neurological condition in Ireland each year'],['860,000','people in Ireland living with a neurological condition']],
+  gallery:[
+   ['portrait','Brain Awareness Week intro post',0,'images/nai-intro.jpg'],
+   ['portrait','“What is Parkinson’s Disease?” explainer',0,'images/nai-parkinsons-explainer.jpg'],
+   ['portrait','Brain tip post',0,'images/nai-brain-tip.jpg'],
+   ['portrait','St Patrick’s Day awareness post',0,'images/nai-st-patricks.jpg'],
+   ['portrait','World Parkinson’s Day post',0,'images/nai-world-parkinsons.jpg'],
+   ['portrait','MND Awareness Day post',0,'images/nai-mnd-day.jpg'],
+   ['portrait','National Carers Week post',0,'images/nai-carers-week.jpg']
+  ]}
+];
+
+$('cases').innerHTML=cases.map(c=>`
+ <a class="case" href="#${c.id}">
+  <span class="tab" style="background:${c.pal.bg};color:${c.pal.deep}">${esc(c.client)}</span>
+  <div class="art" style="background:${c.pal.bg};color:${c.pal.deep}">
+   <h3>${esc(c.title)}</h3>
+   <div class="big">${c.stats.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
+  </div>
+  <div class="body">
+   <p>${esc(c.intro)}</p>
+   <ul class="did">${c.did.slice(0,3).map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
+   <span class="more">View the project</span>
+  </div>
+ </a>`).join('');
+
+/* EARLIER ROLES: each has its own page, edited like the projects above.
+   Add a card photo with img:'images/your-file.jpg', (also used as the page cover) */
+const minis=[
+ {id:'camp-winnebagoe',when:'Summer camp, Ontario',title:'Camp Winnebagoe',role:'Camp Photographer',
+  pal:{bg:'#dbe6e3',deep:'#21413f',acc:'#2f7d74',soft:'#f0f5f3'},
+  img:'images/camp-staff-horses.jpg',
+  text:'Captured and edited daily photography of campers and staff in line with the camp’s bright, positive brand. Curated and published galleries through Bunk1 to keep families engaged all summer, and built rapport with children and staff to capture natural, authentic moments.',
+  intro:'As Camp Photographer at Camp Winnebagoe in Ontario, Canada, I documented daily camp life and kept families connected to their children’s summer through curated, on-brand photography.',
+  meta:[['Role','Camp Photographer'],['Platform','Bunk1'],['Location','Ontario, Canada']],
+  did:['Captured and edited daily photography of campers and staff, delivered to tight daily deadlines','Ensured every image reflected the camp’s bright, positive branding','Curated and published photo sets on Bunk1 to keep parents and families engaged throughout the summer','Built rapport with children and staff so they felt comfortable on camera, capturing natural, authentic moments'],
+    galleryNote:'Photos of campers aren’t shown here to protect the children’s privacy. A full selection of my camp photography is available on request.',
+  gallery:[
+   ['landscape','Canoes at dusk',0,'images/camp-canoes-at-dusk.jpg'],
+   ['landscape','Staff and horses',0,'images/camp-staff-horses.jpg'],
+   ['landscape','Arm in arm',0,'images/camp-arm-in-arm.jpg'],
+   ['landscape','Art class',0,'images/camp-art-class.jpg']
+  ]},
+ {id:'revel-at-the-ragg',when:'Hospitality',title:'Revel at the Ragg',role:'Social Media Assistant',
+  pal:{bg:'#dde7e8',deep:'#0b3542',acc:'#2d7a4b',soft:'#f1f5f5'},
+  img:'images/ragg-logo-cover.jpg',
+  text:'Created and managed content across Instagram and Facebook to build brand visibility. Handled community management and analysed performance metrics to optimise the brand’s digital presence and drive growth.',
+  intro:'As Social Media Assistant at Revel at the Ragg, I created and managed the venue’s social content, building its visibility and community across Instagram and Facebook.',
+  meta:[['Role','Social Media Assistant'],['Channels','Instagram, Facebook'],['Sector','Hospitality']],
+  did:['Created and managed engaging social content to enhance the brand’s visibility','Promoted the venue’s live music programme with gig posters and short-form video teasers','Ran giveaway competitions to drive engagement and grow the audience','Handled community management, responding to customers and building relationships online','Optimised the venue’s digital presence across Instagram and Facebook','Analysed performance metrics to refine content and drive growth'],
+  gallery:[
+   ['reel','Gig teaser: The Whistlin’ Donkeys',1,'images/ragg-whistlin-donkeys.mp4','images/ragg-whistlin-donkeys-poster.jpg'],
+   ['square','Gig poster: Rebel Hearts',0,'images/ragg-rebel-hearts.jpg'],
+   ['reel','Gig teaser: George Murphy & The Rising Sons',1,'images/ragg-george-murphy.mp4','images/ragg-george-murphy-poster.jpg'],
+   ['portrait','Ticket giveaway: The Highstool Prophets',0,'images/ragg-giveaway.jpg']
+  ]},
+ {id:'jewels-by-mea',when:'Ecommerce',title:'Jewels by Mea',role:'Founder',
+  pal:{bg:'#faece4',deep:'#5e4a17',acc:'#d9709c',soft:'#fdf6f1'},
+  img:'images/mea-cover.jpg',
+  text:'Founded and later rebranded my own handmade jewellery business. Used trend analysis from Instagram and Pinterest to inform product development, and owned everything from brand identity to social media marketing and customer engagement, driving traffic, brand awareness and sales.',
+  intro:'What began as a small Etsy shop, Asteria Jewellery Design, grew into Jewels by Mea, the handmade jewellery brand I founded and ran from 2020 to 2022. I owned every part of the business, from designing and making each piece to the brand identity, Shopify store, product photography and social media.',
+  meta:[['Role','Founder, designer and maker'],['Channels','Shopify, Etsy, Instagram, TikTok'],['Timeline','2020 to 2022'],['Started as','Asteria Jewellery Design']],
+  did:['Designed and handmade every piece, using trend analysis from Instagram and Pinterest to guide product development','Led the rebrand from Asteria Jewellery Design to Jewels by Mea','Created the full brand identity: logo suite, colour palette, patterned backgrounds, thank-you cards and business cards','Built and styled the Shopify store, from homepage to product listings','Shot consistent product photography on a signature textured linen backdrop','Ran social media marketing and customer engagement end to end, including a “coming soon” launch campaign','Drove traffic to the store, grew brand awareness and increased sales through strategic content'],
+  gallery:[
+   ['tall','Brand board',0,'images/mea-brand-board.jpg'],
+   ['square','Primary logo',0,'images/mea-logo-cream.jpg'],
+   ['square','Logo on olive',0,'images/mea-logo-olive.jpg'],
+   ['square','Logo on pink',0,'images/mea-logo-pink.jpg'],
+   ['portrait','Brand story post',0,'images/mea-about-post.jpg'],
+   ['tall','Shopify homepage',0,'images/mea-shop-home.jpg'],
+   ['tall','Shopify product range',0,'images/mea-shop-grid.jpg'],
+   ['reel','Dangle hoops',0,'images/mea-dangle-hoops.jpg'],
+   ['reel','Heart earrings',0,'images/mea-heart.jpg'],
+   ['reel','Golden wire star spirals',0,'images/mea-star-spiral.jpg'],
+   ['reel','Freshwater pearl drops',0,'images/mea-pearl-drop.jpg'],
+   ['reel','Beaded starfish',0,'images/mea-starfish.jpg'],
+   ['reel','Seed bead hoops',0,'images/mea-seed-bead-hoops.jpg'],
+   ['reel','Star and pearl drops',0,'images/mea-star-pearl.jpg'],
+   ['reel','Pearl dangle hoops',0,'images/mea-pearl-hoops.jpg'],
+   ['reel','Wire face earrings',0,'images/mea-face.jpg']
+  ]}
+];
+$('minis').innerHTML=minis.map(m=>`
+ <a class="mini" href="#${m.id}"><figure class="pola" style="--phbg:${m.pal.bg}"><div class="shot">${media(m.img,m.title)}</div><figcaption>${esc(m.title)}</figcaption></figure><div class="when">${esc(m.when)}</div><h4>${esc(m.title)}</h4><p class="role">${esc(m.role)}</p><p>${esc(m.text)}</p><span class="more">View the project</span></a>`).join('');
+minis.forEach(m=>{m.client=m.when;m.cover=m.cover||m.img});
+const all=[...cases,...minis];
+
+/* SERVICES: ['Name','Description'] */
+const svc=[
+ ['Short-form video','Repurposing long-form content into high-impact clips and reels, edited for each platform.'],
+ ['Social strategy and copy','Platform-native copy and captions aligned to brand tone of voice.'],
+ ['Content planning','Building and managing content calendars across TikTok, Instagram and Facebook.'],
+ ['Audience growth','Launching new channels and growing engaged communities through consistent content.'],
+ ['Paid social','Running Meta campaigns designed to drive sign-ups, participation and conversions.'],
+ ['Sponsored content','Partner assets across social, print and digital display, delivered to sponsor requirements.'],
+ ['Photography','On-brand photography, captured and edited to daily deadlines.']
+];
+$('svc').innerHTML=svc.map(([h,p])=>`<div><dt>${esc(h)}</dt><dd>${esc(p)}</dd></div>`).join('');
+
+const ADS=['leader','billboard','mpu'];
+const ph=(kind,label,video,src,poster,ratio)=>kind==='cover'?`<div class="ph g-cover"${ratio?` style="aspect-ratio:${esc(ratio)}"`:''}>${media(src,label,0,1)}${src?'':`<span class="tape"></span><span>${esc(label)}</span>`}</div>`:`<figure class="pola g-${kind}"><div class="shot">${media(src,label,poster,ADS.includes(kind)||video===2)}${video===1&&!src?'<i class="play" aria-hidden="true"></i>':''}</div><figcaption>${esc(label)}</figcaption></figure>`;
+const EMB=`<svg class="emb" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${[90,330,600,870,1110].map((x,i)=>{const h=[300,380,420,360,310][i],t=500-h;return `<path d="M${x} 500 C${x-14} ${t+150} ${x+14} ${t+80} ${x} ${t+30}"/><path d="M${x} ${t+30} c-34 -8 -44 -50 -26 -80 c10 16 20 22 26 24 c6 -2 16 -8 26 -24 c18 30 8 72 -26 80z"/><path d="M${x} ${t+40} c-8 -18 -8 -40 0 -58 c8 18 8 40 0 58z"/><path d="M${x} ${500-h*.35} c-50 -20 -80 -70 -86 -120 c40 18 74 60 86 120z"/><path d="M${x+2} ${500-h*.55} c40 -10 70 -50 78 -100 c-40 14 -68 50 -78 100z"/>`}).join('')}</svg>`;
+document.querySelectorAll('[data-emb]').forEach(e=>e.outerHTML=EMB);
+
+const nf=n=>n.toLocaleString('en-IE');
+const bars=(rows)=>{const max=Math.max(...rows.map(r=>r[1]));return `<div class="bars">${rows.map(([l,v])=>`<div class="bar"><span class="bl">${esc(l)}</span><span class="bt"><i style="width:${(v/max*100).toFixed(1)}%"></i></span><b>${nf(v)}</b></div>`).join('')}</div>`};
+const results=r=>`<section class="p-sec"><div class="wrap">
+  <h2>The <span class="script">results</span></h2>
+  <div class="metrics">${r.headline.map(([v,l])=>`<div class="metric"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
+  ${r.source?`<p class="mnote">${esc(r.source)}</p>`:''}
+  ${r.charts?`<div class="charts">${r.charts.map(ch=>`<div class="chart"><h3>${esc(ch.title)}</h3>${bars(ch.rows)}${ch.note?`<p class="mnote">${esc(ch.note)}</p>`:''}</div>`).join('')}</div>`:''}
+  ${r.posts?`<h3 class="sub">Best-performing <span class="script">posts</span></h3>
+  <div class="posts">${r.posts.map(([pl,who,what,v])=>`<div class="post"><div class="pl">${esc(pl)}</div><b>${esc(v)}</b><span>views</span><p>${esc(who)}, ${esc(what.toLowerCase())}</p></div>`).join('')}</div>`:''}
+  ${r.top?`<div class="top"><div class="tl">${esc(r.top.label)}</div><h3>${esc(r.top.title)}</h3>
+   <div class="tstats">${r.top.stats.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
+   <p class="mnote">Views, plays and downloads by platform</p>${bars(r.top.split)}
+  </div>`:''}
+ </div></section>`;
+const renderProject=c=>{
+ const i=all.indexOf(c),nx=all[(i+1)%all.length],el=$('project'),p=c.pal;
+ el.style.cssText=`--pbg:${p.bg};--pdeep:${p.deep};--pacc:${p.acc};--psoft:${p.soft}`;
+ el.innerHTML=`
+ <header class="p-head" data-sparkle="6">
+  ${EMB}
+  <div class="wrap">
+   <a class="back" href="#work">Back to all work</a>
+   <div class="client">${esc(c.client)}</div>
+   <h1>${esc(c.title)}</h1>
+   <p class="sum">${esc(c.intro)}</p>
+   <dl class="meta">${c.meta.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>
+  </div>
+ </header>
+ <div class="wrap p-cover">${ph('cover','Cover image or campaign video',0,c.cover,0,c.coverRatio)}</div>
+ <section class="p-sec"><div class="wrap story">
+  <div><h2>The <span class="script">brief</span></h2><p>${esc(c.intro)}</p>${c.note?`<p class="aside" style="color:${p.acc}">${esc(c.note)}</p>`:''}</div>
+  <div><h2>What I <span class="script">did</span></h2><ul class="did">${c.did.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div>
+ </div></section>
+ ${c.glance?`<section class="p-sec"><div class="wrap"><h2>The <span class="script">campaign</span></h2><div class="metrics">${c.glance.map(([v,l])=>`<div class="metric"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div></div></section>`:''}
+ ${c.results?results(c.results):''}
+ ${c.metrics?`<section class="p-sec"><div class="wrap">
+  <h2>The <span class="script">results</span></h2>
+  <div class="metrics">${c.metrics.map(([v,l])=>`<div class="metric${v?'':' blank'}"><b>${v?esc(v):'—'}</b><span>${esc(l)}</span></div>`).join('')}</div>
+  ${c.metrics.some(m=>!m[0])?'<p class="mnote">Dashed boxes are waiting for your figures.</p>':''}
+ </div></section>`:''}
+ <section class="p-sec"><div class="wrap">
+  <h2>The <span class="script">content</span></h2>
+  ${c.locked?`<div class="lock" id="lock"><h3>Protected photos</h3><p>This gallery features children at camp, so it’s password protected. Enter the password you were given to view it.</p><form id="lockf"><label for="lockpw">Password</label><div class="lrow"><input id="lockpw" type="password" autocomplete="off" required><button class="btn" type="submit">View photos</button></div></form><p id="lockmsg" role="status"></p></div><div class="gallery" id="lockg"></div>`:''}
+  ${c.galleryNote?`<div class="gnote"><h3>A note on <span class="script">privacy</span></h3><p>${esc(c.galleryNote)}</p></div>`:''}
+  <div class="gallery">${c.gallery.map(g=>ph(...g)).join('')}</div>
+  ${c.gallery.some(g=>!g[3])?'<p class="mnote">Placeholder frames, ready for your photos and videos.</p>':''}
+ </div></section>
+ <a class="next" href="#${nx.id}" style="--pbg:${nx.pal.bg};--pdeep:${nx.pal.deep}"><div class="wrap">
+  <div><small>Next project</small><strong>${esc(nx.title)}</strong></div><em>View the project</em>
+ </div></a>`;
+};
+
+const sparkle=el=>{const n=+el.dataset.sparkle;let r=7;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+ if(getComputedStyle(el).position==='static')el.style.position='relative';
+ for(let i=0;i<n;i++){const sp=document.createElement('span');sp.className='sp';sp.setAttribute('aria-hidden','true');sp.textContent='✦';
+  sp.style.cssText=`left:${(rnd()*94+3).toFixed(1)}%;top:${(rnd()*90+4).toFixed(1)}%;font-size:${(10+rnd()*16).toFixed(0)}px;animation-delay:${(rnd()*3).toFixed(2)}s`;el.appendChild(sp)}};
+document.querySelectorAll('[data-sparkle]').forEach(sparkle);
+const b64=t=>Uint8Array.from(atob(t),x=>x.charCodeAt(0));
+let opened=null;
+const showLocked=(L,urls)=>{const g=$('lockg'),box=$('lock');if(box)box.hidden=true;g.innerHTML=L.items.map(([k,cap],i)=>`<figure class="pola g-${k}"><div class="shot">${urls[i]?`<img class="mf" src="${esc(urls[i])}" alt="${esc(cap)}">`:''}</div><figcaption>${esc(cap)}</figcaption></figure>`).join('')};
+const setupLock=L=>{
+ if(opened)return showLocked(L,opened);
+ $('lockf').addEventListener('submit',async e=>{e.preventDefault();const msg=$('lockmsg');msg.textContent='Checking…';
+  try{
+   const base=await crypto.subtle.importKey('raw',new TextEncoder().encode($('lockpw').value),'PBKDF2',false,['deriveKey']);
+   const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(L.salt),iterations:L.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+   const dec=buf=>crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12));
+   try{await dec(b64(L.check))}catch(_){msg.textContent='That password isn’t right. Check it and try again.';return}
+   msg.textContent='Unlocking photos…';const urls=[];showLocked(L,urls);$('lock').hidden=false;
+   let n=0;await Promise.all(L.items.map(async([,,f],i)=>{const r=await fetch(f);if(!r.ok)throw 0;const b=b64((await r.text()).trim());urls[i]=URL.createObjectURL(new Blob([await dec(b)],{type:'image/jpeg'}));n++;msg.textContent=`Unlocking photos… ${n} of ${L.items.length}`;showLocked(L,urls);$('lock').hidden=n<L.items.length?false:true}));
+   opened=urls;showLocked(L,urls);
+  }catch(err){msg.textContent='The photos couldn’t be loaded. Refresh the page and try again.'}
+ });
+};
+const route=()=>{
+ const h=decodeURIComponent(location.hash.slice(1)),c=all.find(x=>x.id===h);
+ $('home').hidden=!!c;$('project').hidden=!c;
+ if(c){renderProject(c);if(c.locked)setupLock(c.locked);$('project').querySelectorAll('[data-sparkle]').forEach(sparkle);window.scrollTo(0,0);document.title=c.title+' · Meadbh Egan'}
+ else{document.title='Meadbh Egan portfolio';const t=h&&$(h);if(t)requestAnimationFrame(()=>t.scrollIntoView());}
+};
+addEventListener('hashchange',route);route();
+
+$('yr').textContent=new Date().getFullYear();
+const out=$('copied');
+$('copy').addEventListener('click',async()=>{
+  const m=$('mail').textContent;
+  try{await navigator.clipboard.writeText(m);out.textContent='Copied'}catch(e){out.textContent=m}
+  setTimeout(()=>out.textContent='',2500);
+});
+}
+</script>
+</body>
+</html>

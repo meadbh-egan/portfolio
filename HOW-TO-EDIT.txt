@@ -1,0 +1,40 @@
+MEADBH EGAN PORTFOLIO: HOW TO EDIT
+
+What's in this folder
+  index.html   the whole website (text, layout and styling)
+  images/      your photos and videos
+
+Opening the file to edit
+  Use a free code editor such as Visual Studio Code (code.visualstudio.com),
+  or edit straight on GitHub if your site is hosted there (see below).
+  To preview, double-click index.html to open it in your browser.
+
+Changing text
+  Most text is in plain sentences in index.html. Search (Ctrl+F or Cmd+F)
+  for the words you want to change and type over them.
+  Your projects, earlier roles and services are near the bottom of the
+  file, under the note "EDIT YOUR PROJECTS HERE". That note explains
+  every option.
+
+Adding a photo or video to a frame
+  1. Save it into the images folder with a simple name and no spaces,
+     e.g. pw-clip1.mp4 or walk-ad.jpg. Keep photos under about
+     500 KB and videos short (under about 20 MB) so the site stays fast.
+  2. In the project's gallery list, add the file path as the 4th item:
+       ['reel','Episode clip, TikTok',1,'images/pw-clip1.mp4']
+  3. For a project's big cover image, add  cover:'images/your-file.jpg',
+     on the line after the project's title.
+  4. For an earlier role, add  img:'images/your-file.jpg',  to that role.
+
+Adding a metric
+  Change [null,'Ad reach'] to ['48,000','Ad reach'].
+
+Adding a new project
+  Copy a whole project block, from { to }, including the comma after it.
+  Paste it below and give it a new id with no spaces, such as 'my-project'.
+  It appears on the home page and gets its own page automatically.
+
+Safety tip
+  Keep a copy of the folder before big changes. If the page goes blank
+  after an edit, a quote mark or comma is usually missing. Undo, or
+  compare against your copy.
